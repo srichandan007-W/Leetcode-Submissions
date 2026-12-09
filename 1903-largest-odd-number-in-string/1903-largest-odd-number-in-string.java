@@ -4,7 +4,7 @@ class Solution {
         int[] arr = new int[len];
 
         for (int i = 0; i < arr.length; i++) {
-            arr[i] = num.charAt(i) - '0';
+            arr[i] = num.charAt(i) ;
         }
 
         int lastoddindex = -1;
