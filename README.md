@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0344-reverse-string) |
+## Math
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
