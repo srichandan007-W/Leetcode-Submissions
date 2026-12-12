@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+| [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 ## String
 |  |
 | ------- |
@@ -12,15 +13,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
+| [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+| [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 ## Array
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1929-concatenation-of-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1929-concatenation-of-array) |
+| [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 ## Simulation
 |  |
 | ------- |
