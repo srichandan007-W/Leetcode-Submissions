@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1929-concatenation-of-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0344-reverse-string) |
 ## Math
 |  |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
