@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
+| [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
 ## String
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1929-concatenation-of-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1929-concatenation-of-array) |
 | [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
+| [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
 ## Simulation
 |  |
 | ------- |
@@ -59,4 +61,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0231-power-of-two) |
+## Divide and Conquer
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
+## Segment Tree
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
+## Prefix Sum
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
 <!---LeetCode Topics End-->
