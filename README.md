@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0179-largest-number) |
 | [1480-running-sum-of-1d-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1929-concatenation-of-array) |
 | [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 | [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1480-running-sum-of-1d-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
