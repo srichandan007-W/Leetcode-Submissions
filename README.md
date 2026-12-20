@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
+| [0485-max-consecutive-ones](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1672-richest-customer-wealth) |
