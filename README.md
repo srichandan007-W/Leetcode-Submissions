@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0645-set-mismatch) |
 | [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 | [3719-longest-balanced-subarray-i](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/3719-longest-balanced-subarray-i) |
 ## String
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0645-set-mismatch) |
 | [2418-sort-the-people](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/2418-sort-the-people) |
 ## Array
 |  |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/1672-richest-customer-wealth) |
@@ -74,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0231-power-of-two) |
+| [0645-set-mismatch](https://github.com/srichandan007-W/Leetcode-Submissions/tree/master/0645-set-mismatch) |
 ## Recursion
 |  |
 | ------- |
